@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Portfolio and resume.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#F6F5F1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E0F12" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2317171B'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%232B4FE0'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    try {
+      var t = localStorage.getItem("theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand__mark" id="brandMark"></span>
+        <span class="brand__name" id="brandName"></span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch theme"></button>
+        <span id="navResume"></span>
+        <button class="icon-btn nav__menu" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <span id="top"></span>
+    <section class="hero container" id="hero" aria-label="Introduction"></section>
+    <div class="marquee" id="marquee" aria-hidden="true"></div>
+    <section class="section container" id="about"></section>
+    <section class="section section--stack container" id="work"></section>
+    <section class="section container" id="experience"></section>
+    <section class="section container" id="skills"></section>
+    <section class="section container" id="education"></section>
+    <section class="contact-wrap container" id="contact"></section>
+  </main>
+
+  <footer class="footer container" id="footer"></footer>
+
+  <noscript><p class="container">Please turn on JavaScript to see this portfolio.</p></noscript>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
