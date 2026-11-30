@@ -49,7 +49,7 @@ window.PORTFOLIO = {
 
     // Each paragraph is one string. The first one is shown larger.
     about: [
-      "I have a background in English Literature and experience in social welfare through my NGO internship.",
+      "Hi, I’m Remo Joshuva. I’m a friendly and curious person who loves learning new things and exploring different ideas. I enjoy meeting new people, working with others, and taking on new challenges. I believe in improving myself every day and making the most of every opportunity. I’m someone who likes to keep things simple, stay positive, and enjoy life.",
       "I am currently learning Python and data analytics, and I am interested in exploring opportunities in technology and software development.",
       "I am eager to learn new skills, gain practical experience, and contribute to meaningful projects. I am open to internships and opportunities that help me grow professionally.",
     ],
