@@ -291,7 +291,10 @@
           var inner = (c.year ? '<p class="edu__year">' + esc(c.year) + "</p>" : "") +
             "<h4>" + esc(c.name) + (url ? " " + svg("arrowUpRight", 15) : "") + "</h4>" +
             (c.issuer ? "<p>" + esc(c.issuer) + "</p>" : "");
-          return '<li class="edu-item reveal">' + (url ? '<a href="' + url + '"' + external(c.url) + ">" + inner + "</a>" : inner) + "</li>";
+          var pts = (c.points || []).length
+            ? '<ul class="edu__points">' + c.points.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>"
+            : "";
+          return '<li class="edu-item reveal">' + (url ? '<a href="' + url + '"' + external(c.url) + ">" + inner + "</a>" : inner) + pts + "</li>";
         }).join("") + "</ul></div>"
       : "";
     var title = edu.length && certs.length ? "Education &amp; <em>certificates</em>" : edu.length ? "My <em>education</em>" : "My <em>certificates</em>";

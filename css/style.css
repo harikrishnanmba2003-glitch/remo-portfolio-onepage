@@ -470,6 +470,8 @@ button { font: inherit; }
 .edu-item p { font-size: 15px; color: var(--muted); }
 .edu__year { margin-bottom: 4px; font: 400 12px/1.4 var(--font-mono) !important; color: var(--faint) !important; }
 .edu__note { margin-top: 4px; font-size: 14px !important; }
+.edu__points { margin-top: 8px; padding-left: 18px; list-style: disc; display: grid; gap: 4px; }
+.edu__points li { font-size: 14px; line-height: 1.55; color: var(--muted); }
 
 /* ---------- contact ---------- */
 .contact-wrap { padding-block: clamp(56px, 8vw, 104px) clamp(40px, 6vw, 72px); border-top: 1px solid var(--line); }

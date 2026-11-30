@@ -101,8 +101,6 @@ window.PORTFOLIO = {
         "Assisted in conducting needs assessment meetings and understanding community challenges.",
         "Helped explain government welfare schemes and educational opportunities to community members.",
         "Participated in field visits and supported social welfare and educational initiatives.",
-        "Visited field work areas in Aynavaram (Dr. Ambedkar Nagar and Pudhu Nagar), Saidapet and Korukkupet, meeting community leaders, students and youth groups.",
-        "Completed the internship with a certificate from the Project Director, noting my punctuality, commitment and sincere involvement.",
       ],
     },
   ],
@@ -128,9 +126,14 @@ window.PORTFOLIO = {
     },
   ],
 
-  // e.g. { name: "Google Data Analytics", issuer: "Google", year: "2026", url: "" }. url is optional.
+  // e.g. { name: "Google Data Analytics", issuer: "Google", year: "2026", url: "" }. url and points are optional.
   certifications: [
-    { name: "Internship Completion Certificate: Social Welfare and Education (10 Dec 2025 – 9 Jan 2026)", issuer: "Janodayam Social Education Centre, Chennai", year: "2026", url: "" },
+    { name: "Internship Completion Certificate: Social Welfare and Education (10 Dec 2025 – 9 Jan 2026)", issuer: "Janodayam Social Education Centre, Chennai", year: "2026", url: "",
+      points: [
+        "Visited field work areas in Aynavaram (Dr. Ambedkar Nagar and Pudhu Nagar), Saidapet and Korukkupet, meeting community leaders, students and youth groups.",
+        "Completed the internship with a certificate from the Project Director, noting my punctuality, commitment and sincere involvement.",
+      ],
+    },
   ],
 
   contact: {
